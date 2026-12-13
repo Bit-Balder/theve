@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "nextQueryIndex": 0,
+  "pages": {
+    "barn-swedish": 8,
+    "tv6-tecknat": 4,
+    "tv1-news-culture": 8,
+    "tv2-society": 2,
+    "tv3-series": 4,
+    "tv4-entertainment": 4,
+    "tv5-film": 2,
+    "tv7-crime": 4,
+    "natur-animals": 4,
+    "barn-vhs": 8,
+    "tv6-swedish-dub": 2,
+    "barn-classics": 8,
+    "tv6-animation": 8,
+    "barn-dubbed": 2
+  },
+  "updatedAt": "2026-12-13T18:29:27.291Z"
+}
